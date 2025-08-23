@@ -9,10 +9,6 @@
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=RsCodeDump&theme=chartreuse-dark)](https://github.com/0xSickb0y/RsCodeDump)
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=writeups&theme=chartreuse-dark&description_lines_count=2&card_width=700)](https://github.com/0xSickb0y/writeups)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=SearchParty&theme=chartreuse-dark)](https://github.com/0xSickb0y/SearchParty)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=api-hacking&theme=chartreuse-dark&description_lines_count=2&card_width=700)](https://github.com/0xSickb0y/api-hacking)
-
-
 ## Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=0xSickb0y&theme=chartreuse-dark&show_icons=true&hide_border=false&count_private=false&text_bold=true) 
