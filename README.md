@@ -8,6 +8,8 @@
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=RsCodeDump&theme=chartreuse-dark)](https://github.com/0xSickb0y/RsCodeDump)
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=writeups&theme=chartreuse-dark&description_lines_count=2&card_width=700)](https://github.com/0xSickb0y/writeups)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=siege&theme=chartreuse-dark)](https://github.com/0xSickb0y/siege)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=0xSickb0y&repo=api-hacking&theme=chartreuse-dark)](https://github.com/0xSickb0y/api-hacking)
 
 ## Stats
 
