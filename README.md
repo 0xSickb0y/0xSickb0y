@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=18&duration=3500&pause=11000&color=FFFFFF&background=FFFFFF00&multiline=true&width=435&height=32&lines=0xSickb0y&color=7DFA00)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=14&duration=3500&color=FFFFFF&background=FFFFFF00&vCenter=true&width=435&height=30&lines=+;%E2%80%A2+Cyber+Security+Student;%E2%80%A2+Capture+the+Flag+player;%E2%80%A2+Aspiring+Red+Team+operator&color=7DFA00)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=14&duration=3500&color=FFFFFF&background=FFFFFF00&vCenter=true&width=435&height=30&lines=+;%E2%80%A2+Cyber+Security+Professional;%E2%80%A2+Capture+the+Flag+player;%E2%80%A2+Aspiring+Red+Team+operator&color=7DFA00)](https://git.io/typing-svg)
 
 ## Pinned
 
